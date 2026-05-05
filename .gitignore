@@ -1,0 +1,51 @@
+## ROS (catkin/colcon)
+/build/
+/devel/
+/install/
+/log/
+/.ros/
+/.catkin_tools/
+/.colcon/
+/.colcon*/
+
+## Python
+**/__pycache__/
+**/*.py[cod]
+**/*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+## Virtualenvs
+.venv/
+venv/
+
+## Outputs (generated OpenCV images/videos)
+/outputs/
+
+## Historical / external code and raw media (intentionally excluded)
+/code/diy_driverless_car_ROS/
+/code/updated_code/diy_driverless_car_ROS/
+
+## Ignore all videos (privacy) except curated docs assets
+*.mp4
+*.mov
+*.avi
+*.webm
+!docs/assets/*.mp4
+!docs/assets/*.mov
+!docs/assets/*.avi
+!docs/assets/*.webm
+
+## OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+## Jupyter
+.ipynb_checkpoints/
+
+## Optional: keep vendored repos from being treated as repos
+**/.git/
